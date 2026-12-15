@@ -1,4 +1,4 @@
-package com.personal.stockmonitor;
+package com.personal.stockmonitor;import android.webkit.CookieManager;
 import android.app.*;import android.os.*;import android.content.*;import android.webkit.*;import android.widget.*;import android.view.*;import android.text.*;import java.util.*;import java.io.*;import java.net.*;import java.math.*;import java.time.*;
 public class MainActivity extends Activity {
  static final String BASE="https://www.acekenvueindia.com", URL=BASE+"/reports/CurrentStockReport.csv";
